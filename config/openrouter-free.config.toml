@@ -1,0 +1,5 @@
+# Candidate selected from public metadata, 2026-10-21. Live Codex tool use is unverified.
+model_provider = "openrouter"
+model = "cohere/north-mini-code:free"
+web_search = "disabled"
+# Approval and sandbox policy inherit from the normal user configuration.

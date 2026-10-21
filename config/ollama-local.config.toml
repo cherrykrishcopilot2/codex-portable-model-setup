@@ -1,0 +1,5 @@
+# Optional template only. Replace this placeholder with an installed local tool-capable model.
+# This file is NOT installed automatically. Do not choose a cloud model.
+model_provider = "ollama"
+model = "REPLACE_WITH_VERIFIED_LOCAL_MODEL"
+web_search = "disabled"
